@@ -1,11 +1,11 @@
 ##Autonomous systems course
 
-This code was created in order to allow for experimentation, towards developing specific modules of an autonomous simulated vehicle. Next, you can find instructions on how to setup the code in your PC / laptop, the description of the code, as well as the challenges.
+This code was created in order to allow for experimentation, towards developing specific modules of an autonomous simulated vehicle that performs full exploration and coverage of an unknown a priori environment. Next, you can find instructions on how to setup the code in your PC / laptop, the description of the code, as well as the challenges.
 
 The perfect score is 100 points, but if you do your best you can reach 150!
 
-- Installation / setup
-- Modules description
+- [Installation / setup](https://github.com/etsardou/autonomous_systems_architectures/wiki/Installation-&--setup)
+- [Modules description](https://github.com/etsardou/autonomous_systems_architectures/wiki/Modules-description)
 - **Part 1 - Obstacle avoidance / random wandering** (*50 pts*)
 	- Challenge 1 [*15 pts*]: Obstacle avoidance using the sonars sensors
 	- Challenge 2 [*15 pts*]: Obstacle avoidance using the laser sensor
