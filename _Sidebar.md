@@ -1,5 +1,6 @@
 - [Installation / setup](https://github.com/etsardou/autonomous_systems_architectures/wiki/Installation-&--setup)
 - [Modules description](https://github.com/etsardou/autonomous_systems_architectures/wiki/Modules-description)
+- [How to execute the code](https://github.com/etsardou/autonomous_systems_architectures/wiki/How-to-execute-the-code)
 - Challenge 1 [*15 pts*]: [Obstacle avoidance using the sonars sensors](https://github.com/etsardou/autonomous_systems_architectures/wiki/Challenge-1:-Obstacle-avoidance-using-the-sonars-sensors)
 - Challenge 2 [*15 pts*]: [Obstacle avoidance using the laser sensor](https://github.com/etsardou/autonomous_systems_architectures/wiki/Challenge-2:-Obstacle-avoidance-using-the-laser-sensor)
 - Challenge 3 [*10 pts*]: [Obstacle avoidance using sonar and laser sensors via a subsumption architecture](https://github.com/etsardou/autonomous_systems_architectures/wiki/Challenge-3:-Obstacle-avoidance-using-sonar-and-laser-sensors-via-a-subsumption-architecture)
