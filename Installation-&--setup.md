@@ -46,12 +46,6 @@ cd stdr_simulator
 git checkout autonomous_systems
 ```
 
-Finally clone the current repository:
-```bash
-cd ~/catkin_ws/src
-git clone https://github.com/etsardou/autonomous_systems_architectures.git
-```
-
 Build the packages:
 ```bash
 cd ~/catkin_ws
@@ -66,3 +60,25 @@ If the build was successful you are ok!
 If you don't have a github account create one! Then login, go to the autonomous_systems_architectures repository [here](https://github.com/etsardou/autonomous_systems_architectures) and fork it to your account (the fork button is at the top right of the repositorie's webpage).
 
 You have to do this, in order to upload the challenges code in your own repository.
+
+Clone the autonomous_systems repository located in your profile:
+```bash
+cd ~/catkin_ws/src
+git clone https://github.com/YOUR_USERNAME/autonomous_systems_architectures.git
+```
+
+Build the package:
+```bash
+cd ~/catkin_ws
+catkin_make --pkg autonomous_systems_architectures
+```
+
+Then, add the following line at the end of the ```$HOME/.bashrc``` file:
+```bash
+source ~/catkin_ws/devel/setup.bash
+```
+
+Finally, either close all consoles and reopen them, or execute in every console the following:
+```bash
+source ~/.bashrc
+```
