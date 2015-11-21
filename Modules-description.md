@@ -9,7 +9,7 @@ The ```autonomous_systems_architectures``` repository contains one ROS package, 
 	- ```rviz.launch```: Launches rviz, a ROS visualization tool. There you can see the robot, the created paths, the subgoals, as well as the map and the coverage field
 	- ```exploration.launch```: Launches everything
 	- ```all_except_exploration.launch```: Launches everything except the autonomous_exploration node (foro initialization purposes)
-	- ```exploration_standalone.launch```: Launches only the autonomous_exploration node (after all the others)
+	- ```exploration_only.launch```: Launches only the autonomous_exploration node (after all the others)
 - ```rviz/config.rviz```: Configuration file for the visualization
 - ```CMakeLists.txt```: The makefile
 - ```package.xml```: ROS-specific configuration file
