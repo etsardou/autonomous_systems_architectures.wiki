@@ -21,7 +21,7 @@ Hints for coding assistance:
 - [1](https://github.com/etsardou/autonomous_systems_architectures/blob/master/autonomous_exploration/src/navigation.py#L61)
 - [2](https://github.com/etsardou/autonomous_systems_architectures/blob/master/autonomous_exploration/src/navigation.py#L77)
 
-Also fill the ```produceSpeedsMotorSchema``` [here](https://github.com/etsardou/autonomous_systems_architectures/blob/master/autonomous_exploration/src/speeds_assignment.py#L142) and assign the final velocities equal to [l_goal, a_goal] (the velocities produced by the ```velocitiesToNextSubtarget``` function).
+Also fill the ```produceSpeedsMotorSchema``` [here](https://github.com/etsardou/autonomous_systems_architectures/blob/master/autonomous_exploration/src/speeds_assignment.py#L142) and assign the final velocities equal to \[l_goal, a_goal\] (the velocities produced by the ```velocitiesToNextSubtarget``` function).
 
 The robot must follow the produced path as faithfully as possible. You will check this in rviz.
 
