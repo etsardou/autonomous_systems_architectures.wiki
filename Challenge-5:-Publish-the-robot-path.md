@@ -14,7 +14,7 @@ Go to the ```autonomous_exploration/config/autonomous_explo.yaml``` and change t
 
 ## Task
 
-The task is to fill a part of the ```readRobotPose``` function located [here](https://github.com/etsardou/autonomous_systems_architectures/blob/master/autonomous_exploration/src/robot_perception.py#L124). Simply add all the robot poses to the proper class variable (avoiding duplicates) and the path will show up in rviz when the robot moves. 
+The task is to fill a part of the ```readRobotPose``` function located [here](https://github.com/etsardou/autonomous_systems_architectures/blob/master/autonomous_exploration/src/robot_perception.py#L130). Simply add all the robot poses to the proper class variable (avoiding duplicates) and the path will show up in rviz when the robot moves. 
 
 ## Points
 
