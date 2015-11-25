@@ -51,7 +51,6 @@ Build the packages:
 cd ~/catkin_ws
 catkin_make --pkg crsm-slam-ros-pkg
 catkin_make --pkg stdr_simulator
-catkin_make --pkg autonomous_systems_architectures
 ```
 If the build was successful you are ok!
 
