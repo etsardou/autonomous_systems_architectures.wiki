@@ -49,8 +49,7 @@ git checkout autonomous_systems
 Build the packages:
 ```bash
 cd ~/catkin_ws
-catkin_make --pkg crsm-slam-ros-pkg
-catkin_make --pkg stdr_simulator
+catkin_make
 ```
 If the build was successful you are ok!
 
