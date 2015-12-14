@@ -78,7 +78,7 @@ catkin_make
 
 Then, add the following line at the end of the ```$HOME/.bashrc``` file:
 ```bash
-source ~/catkin_ws/devel/setup.bash
+source ~/catkin_ws/devel/setup.bash --extend
 ```
 
 Finally, either close all consoles and reopen them, or execute in every console the following:
