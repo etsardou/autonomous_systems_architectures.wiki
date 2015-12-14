@@ -68,7 +68,12 @@ git clone https://github.com/YOUR_USERNAME/autonomous_systems_architectures.git
 Build the package:
 ```bash
 cd ~/catkin_ws
-catkin_make --pkg autonomous_systems_architectures
+catkin_make --pkg autonomous_exploration
+```
+or
+```bash
+cd ~/catkin_ws
+catkin_make
 ```
 
 Then, add the following line at the end of the ```$HOME/.bashrc``` file:
